@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / web junk
+node_modules/
+dist/
+
+# Python (if you also push desktop version)
+__pycache__/
+*.pyc
+venv/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Media backups
+*.mp4
+*.mov
+
+# System
+*.tmp

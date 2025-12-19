@@ -1,2 +1,8 @@
-# arranging-memories
-A real-time hand-gesture controlled fluid simulation built using Python, OpenCV, and MediaPipe. The project tracks hand movements through a webcam and uses them to interact with a particle-based fluid system inside a 3D/2D container, allowing users to push, move, and manipulate fluid dynamically.
+# Arranging Memories
+
+A hand-controlled interactive memory cloud inspired by floating photo installations.
+
+## Controls
+- Pinch fingers → Scale memories
+- Move hand → Rotate memories
+- ESC → Exit
